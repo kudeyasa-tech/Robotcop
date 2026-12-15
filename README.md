@@ -1,4 +1,4 @@
-1. one cpp file
+1. one cpp file (TT1L_G01.cpp)
 2. a report pdf format
 - class diagram
 - flowchart
